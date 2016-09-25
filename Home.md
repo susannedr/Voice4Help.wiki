@@ -16,3 +16,5 @@ Some of them are:<br>
 Within this project, step 1 is either carried out with an emergency watch or with a voice command to an Amazon Echo. A typical emergency situation is that a person has fallen and is lying on the floor without being able to move. Two of the natural reactions are to call for help or to [hit the floor](https://github.com/susannedr/smart-emergency-button/wiki/Hit-the-watch) or any hard surface in order to get the attention of neighbours.
 
 Step 2 and 3 are carried out with an Amazon Echo device that starts a dialog to check whether an alarm is true and which severity it has.
+
+Here are some issues we ran into.
