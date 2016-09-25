@@ -1,4 +1,4 @@
-Welcome to the smart-emergency-button wiki!
+# Welcome to the smart-emergency-button wiki!
 
 We want to improve the conventional emergency systems since we identified several shortcomings. Some of them are:
 1. non-natural way of alarm triggering
