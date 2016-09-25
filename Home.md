@@ -13,4 +13,5 @@ Some of them are:<br>
 3. ask user for severity and urgency of situation<br>
 <br>
 
-Step 2 and 3 are carried out with an Amazon Echo device.
+
+Within this project, step 1 is either carried out with an emergency watch or with a voice command to an Amazon Echo. Step 2 and 3 are carried out with an Amazon Echo device.
