@@ -17,4 +17,4 @@ Within this project, step 1 is either carried out with an emergency watch or wit
 
 Step 2 and 3 are carried out with an Amazon Echo device that starts a dialog to check whether an alarm is true and which severity it has.
 
-Here are some issues we ran into.
+Here are some [issues](https://github.com/susannedr/smart-emergency-button/wiki/Issues) we ran into.
